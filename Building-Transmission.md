@@ -1,5 +1,3 @@
-# Building Transmission #
-
 If you are searching for a HOWTO, covering a specific distribution or device (NAS, router, ...), have a look at the [[Running Transmission on a headless machine|HeadlessUsage]] page
 
 ## Getting the Source ##
