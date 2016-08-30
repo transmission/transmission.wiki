@@ -3,17 +3,17 @@
 New to Transmission?
 
   * Try the Help in Transmission's "Help" menu.
-  * simplehelp.net has an introduction for [http://www.simplehelp.net/2008/07/17/how-to-use-transmission-as-your-bittorrent-client-os-x/ Transmission on Macs].
-  * Jun Azua has an introduction for [http://www.junauza.com/2009/01/how-to-use-bittorrent-in-linux.html Transmission GUI on Linux].
+  * simplehelp.net has an introduction for [Transmission on Macs](http://www.simplehelp.net/2008/07/17/how-to-use-transmission-as-your-bittorrent-client-os-x/).
+  * Jun Azua has an introduction for [Transmission GUI on Linux](http://www.junauza.com/2009/01/how-to-use-bittorrent-in-linux.html).
   * Running Transmission [wiki:HeadlessUsage without a GUI]
   * Using Transmission [wiki:WebInterface from a web browser]
   * Also see our [FrequentlyAskedQuestions Frequently Asked Questions].
 
 Want to learn more?
 
-  * Visit our [https://forum.transmissionbt.com/ forums]
-  * Visit our [https://en.wikipedia.org/wiki/Irc IRC] channel: [irc://irc.freenode.net/transmission #transmission on freenode]
-  * Follow us on [https://twitter.com/transmissionbt twitter]
+  * Visit our [forums](https://forum.transmissionbt.com)
+  * Visit our [IRC](https://en.wikipedia.org/wiki/IRC) channel: [#transmission on freenode(irc://irc.freenode.net/transmission)
+  * Follow us on [twitter](https://twitter.com/transmissionbt)
 
 # 2. More Documentation #
 
@@ -49,5 +49,5 @@ Please contact us if you are interested in supporting Transmission in any of the
   * [wiki:Translating Language Translations]
   * Bug and request management
   * Documentation and Wiki Editing
-  * [https://www.transmissionbt.com/donate.php Donations]
+  * [Donations](https://www.transmissionbt.com/donate.php)
   * If you want to alert us to a security vulnerability, please email security@transmissionbt.com. Please note that general support questions belong on the forum, and will be ignored if sent to this email.
