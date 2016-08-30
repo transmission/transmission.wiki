@@ -1,5 +1,3 @@
-# Transmission Support and Development #
-
 # 1. General Help #
 
 New to Transmission?
