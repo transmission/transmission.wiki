@@ -5,7 +5,7 @@ To make remote control easier from an arbitrary machine, Transmission Core can a
 
 The Core components and methods of control are shown below:
 
-[[Image(Transmission_Architecture.gif)]]
+![Architecture](https://transmission.github.io/wiki-images/Transmission_Architecture.gif)
 
 From the above diagram it can be seen that a Transmission Core may be controlled by the following:
  * ''Local'' directly linked GUI (OS X, GTK+)
@@ -15,7 +15,7 @@ From the above diagram it can be seen that a Transmission Core may be controlled
 
 The multiple methods of controlling Transmission and the various native GUIs available result in several different Transmission products as shown in the figure below:
 
-[[Image(Transmission_Products.gif)]]
+![Products](https://transmission.github.io/wiki-images/Transmission_Products.gif)
 
 The products are:
  * Transmission Desktop - OS X
