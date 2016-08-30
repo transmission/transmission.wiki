@@ -58,7 +58,7 @@ Sometimes you have a need to stay current with upstream releases, even though yo
         $ wget https://github.com/downloads/libevent/libevent/libevent-2.0.18-stable.tar.gz
         $ tar xzf libevent-2.0.18-stable.tar.gz
         $ cd libevent-2.0.18-stable
-        $ CFLAGS#"-Os -march#native" ./configure && make
+        $ CFLAGS="-Os -march=native" ./configure && make
 
    Now, we would really like to be able to upgrade to a new version in the future, so there should be a mechanism other than the classic "make install" which keeps count of what went where (and ideally this is not a piece of paper). So we build a very simple Debian package from the compiled files and install it. Basically you just enter the following command and hit return until a nice text message tells you that all is done.
 
@@ -72,7 +72,7 @@ Sometimes you have a need to stay current with upstream releases, even though yo
         $ wget http://download-origin.transmissionbt.com/files/transmission-2.51.tar.bz2
         $ tar xjf transmission-2.51.tar.bz2
         $ cd transmission-2.51
-        $ CFLAGS="-Os -march=native" ./configure && make && checkinstall
+        # CFLAGS="-Os -march=native" ./configure && make && checkinstall
 
 _Thanks to josen at http://falkhusemann.de/blog/2012/05/compiling-transmission-bittorrent-for-debiand/ for the original Debian Squeeze howto section._
 
@@ -99,7 +99,7 @@ However, Transmission needs other packages unavailable in `yum`:
 
 Before building Transmission, you need to set the pkgconfig environment setting:
 
-    $ export PKG_CONFIG_PATH#/usr/local/lib/pkgconfig
+    $ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
 _After you install those you can skip [to this section](#BuildingFromTarball)._
 
@@ -110,9 +110,11 @@ If this is your first time compiling on Unix, you'll need a few basic tools:
  * libtool
  * gettext 0.14.1 or newer
  * intltool 0.40 or newer
+
 If you're planning to build from SVN:
  * automake 1.9 or newer
  * autoconf 2.54 or newer
+
 Once you've got the basics out of the way, here are the libraries that Transmission needs to have in order to build:
  * OpenSSL 0.9.8 or newer, preferably ssl or gnutls support.
  * libcurl 7.16.3 or newer
@@ -159,9 +161,9 @@ For Windows XP and above there are several choices:
 
 With Cygwin http://cygwin.com/ installed, the CLI tools (transmission-remote, transmissioncli, etc.) and the daemon can be built easily.
 
-No patches needed(*), all the recent versions of Transmission built almost out-of-the-box (you need to install the prerequisites), and the CLI tools work better under Cygwin that those built with MinGW.
+No patches needed(\*), all the recent versions of Transmission built almost out-of-the-box (you need to install the prerequisites), and the CLI tools work better under Cygwin that those built with MinGW.
 
-(*) At the release time of version 2.0, *libevent* is not bundled and it's also not in Cygwin distribution (but was added later)... so you need to build it (which is as easy as ./configure, make install).  To build transmission you may need to add LDFLAGS#"-L/usr/local/lib" to the configure script (LIBEVENT_LIBS doesn't seem to work when it comes to build all the test programs).  Additionally *libutp* needs deleting -ansi on the Makefile.
+(\*) At the release time of version 2.0, **libevent** is not bundled and it's also not in Cygwin distribution (but was added later)... so you need to build it (which is as easy as ./configure, make install). To build transmission you may need to add LDFLAGS="-L/usr/local/lib" to the configure script (LIBEVENT_LIBS doesn't seem to work when it comes to build all the test programs).  Additionally **libutp** needs deleting -ansi on the Makefile.
 
 With version 2.51 miniupnpc fails to build, see http://miniupnp.tuxfamily.org/forum/viewtopic.php?t#1130.
 
@@ -183,13 +185,13 @@ The procedure: wiki:BuildingTransmissionQtWindows
 The transmission `./configure` (or `./autogen.sh`) script allows you to switch on/off certain parts. To use these, you'll either use `--enable-*` or `--disable-*`. eg. To disable the GTK client: `--disable-gtk`.
 
 The switches that are available are:
- * *gtk* # enables GTK+ client (default)
- * *daemon* # enables transmission-daemon and *-remote client (default)
- * *cli* # enables cli client (default. deprecated, consider using the daemon)
- * *libnotify* # enables lib notify (default)
- * *nls* # enables native language support (default)
- * *mac* # enables Mac client (default, if possible)
- * *wx* # enables wxWidgets client (unsupported)
- * *beos* # enables beos client (unsupported)
+ * **gtk** = enables GTK+ client (default)
+ * **daemon** = enables transmission-daemon and *-remote client (default)
+ * **cli** = enables cli client (default. deprecated, consider using the daemon)
+ * **libnotify** = enables lib notify (default)
+ * **nls** = enables native language support (default)
+ * **mac** = enables Mac client (default, if possible)
+ * **wx** = enables wxWidgets client (unsupported)
+ * **beos** = enables beos client (unsupported)
 
 Note: _`--disable-nls` removes the dependancy on gettext and intltool. It's designed for, and should only be used on, [HeadlessUsage embedded devices]. If you do have GTK+ installed on your box, you must also specify `--disable-gtk`._
