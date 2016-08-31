@@ -36,7 +36,7 @@ On Ubuntu, you can install the required development tools with this command:
 
     $ sudo apt-get install build-essential automake autoconf libtool pkg-config intltool libcurl4-openssl-dev libglib2.0-dev libevent-dev libminiupnpc-dev libminiupnpc5 libappindicator-dev
 
-_After you install those you can skip [to this section](#BuildingFromTarball)._
+_After you install those you can skip [to this section](#building-from-a-tarball)._
 
 #### Debian Squeeze ####
 
@@ -99,7 +99,7 @@ Before building Transmission, you need to set the pkgconfig environment setting:
 
     $ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
-_After you install those you can skip [to this section](#BuildingFromTarball)._
+_After you install those you can skip [to this section](#building-from-a-tarball)._
 
 #### Normal ####
 
@@ -124,7 +124,7 @@ Once you've got the basics out of the way, here are the libraries that Transmiss
 
 _You'll also need to install the corresponding `-devel` packages._
 
-### <a name="BuildingFromTarball"></a> Building from a tarball ###
+### Building from a tarball ###
 
     $ tar xvjf transmission-1.76.tar.bz2
     $ cd transmission-1.76
