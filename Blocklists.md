@@ -26,10 +26,14 @@ There is a third option: add the blocklist URL in settings.json (only one blockl
 
 settings.json snippet:
 
-    "blocklist-enabled": true,
-    "blocklist-url": "http://www.example.com/blocklist",
+```json
+"blocklist-enabled": true,
+"blocklist-url": "http://www.example.com/blocklist",
+```
 
 update by hand example:
 
-    $ transmission-remote -n admin:password --blocklist-update
-    localhost:9091/transmission/rpc/ responded: "success"
+```console
+$ transmission-remote -n admin:password --blocklist-update
+localhost:9091/transmission/rpc/ responded: "success"
+```
