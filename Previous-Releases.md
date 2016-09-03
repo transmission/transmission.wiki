@@ -1,4 +1,4 @@
-**We strongly recommend that you use the [current version](https://www.transmissionbt.com/download/) of Transmission unless you have a legacy operating system version shown below.**
+**We strongly recommend that you use the [current version](https://transmissionbt.com/download/) of Transmission unless you have a legacy operating system version shown below.**
 
 If you have a legacy operating system version, this table shows the best Transmission version to use:
   * **Mac OS X 10.6 Intel (Snow Leopard)**  
