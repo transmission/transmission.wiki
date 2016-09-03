@@ -1,5 +1,3 @@
-# Transmission is Downloading Files I Asked It To Not Download #
-
 ## Summary ##
 
 BitTorrent content is grouped into pieces that are typically somewhere between 64 KiB and 1 MiB in size.  The .torrent file comes with a checksum for each piece, and every byte in that piece needs to be downloaded before the checksum can be compared for correctness.
