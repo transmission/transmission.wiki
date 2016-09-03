@@ -4,11 +4,11 @@ If you are searching for a HOWTO, covering a specific distribution or device (NA
 
 #### Recommended ####
 
-Source code for official releases can be found on our [download page](http://www.transmissionbt.com/download.php).
+Source code for official releases can be found on our [download page](https://transmissionbt.com/download/).
 
 #### Experimental ####
 
-Automated source code tarballs including the newest code [are now available, too!](http://build.transmissionbt.com/job/trunk-linux/)
+Automated source code tarballs including the newest code [are now available, too!](https://build.transmissionbt.com/job/trunk-linux/)
 
 If you want to check out the source code yourself from svn, open a terminal window and type:
 
