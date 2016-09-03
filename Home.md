@@ -47,5 +47,5 @@ Please contact us if you are interested in supporting Transmission in any of the
   * [[Language Translations|Translating]]
   * Bug and request management
   * Documentation and Wiki Editing
-  * [Donations](https://www.transmissionbt.com/donate.php)
+  * [Donations](https://transmissionbt.com/donate/)
   * If you want to alert us to a security vulnerability, please email security@transmissionbt.com. Please note that general support questions belong on the forum, and will be ignored if sent to this email.
