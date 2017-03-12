@@ -17,4 +17,4 @@ If you have a legacy operating system version, this table shows the best Transmi
     Latest version: [Transmission 0.6.1](https://github.com/transmission/transmission-releases/raw/master/Transmission-0.6.1.dmg)  
     SHA256 hash: [`1bc2cbdfb3df814e8e4b8e2f74b3063eca55a5b0fb08f6dc6e567dfb449398b8`](https://www.virustotal.com/en/file/1bc2cbdfb3df814e8e4b8e2f74b3063eca55a5b0fb08f6dc6e567dfb449398b8/analysis/)
 
-A complete collection of earlier releases can be found [here](https://download.transmissionbt.com/files/).
+A complete collection of earlier releases can be found [here](https://github.com/transmission/transmission-releases).
