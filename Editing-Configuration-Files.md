@@ -208,3 +208,5 @@ In short:
 ### Options
 
  * **PeerSocketTOS:** Number (Default = 0)
+ * **RPCHostWhitelist:** String, see "rpc-host-whitelist" above.
+ * **RPCUseHostWhitelist:** Boolean, see "rpc-host-whitelist-enabled" above.
