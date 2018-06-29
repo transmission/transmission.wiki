@@ -26,7 +26,6 @@ Want to learn more?
  * [[RPC Protocol Specification|RPC Protocol Specification]]
  * [[Transmisson's Peer ID and User-Agent headers|Peer ID and User Agent]]
  * [[Peer Status Text explained|Peer Status Text]]
- * [[Creating a Shark Time Trace|Shark]]
 
 # 3. Report a problem / request a feature #
 
