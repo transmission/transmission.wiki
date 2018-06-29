@@ -18,7 +18,7 @@ Want to learn more?
 # 2. More Documentation #
 
  * [[Configuration Files|ConfigFiles]]
- * [[Editing Configuration Files|EditConfigFiles]]
+ * [[Editing Configuration Files|Editing Configuration Files]]
  * [[Environment Variables|EnvironmentVariables]]
  * [[Extending Transmission using Scripts|Scripts]]
  * [[Blocklists]]
