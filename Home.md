@@ -19,13 +19,13 @@ Want to learn more?
 
  * [[Configuration Files|Configuration Files]]
  * [[Editing Configuration Files|Editing Configuration Files]]
- * [[Environment Variables|EnvironmentVariables]]
+ * [[Environment Variables|Environment Variables]]
  * [[Extending Transmission using Scripts|Scripts]]
  * [[Blocklists]]
- * [[How to build Transmission|Building]]
+ * [[How to build Transmission|Building Transmission]]
  * [[RPC Protocol Specification|rpc]]
- * [[Transmisson's Peer ID and User-Agent headers|PeerId]]
- * [[Peer Status Text explained|PeerStatusText]]
+ * [[Transmisson's Peer ID and User-Agent headers|Peer ID and User Agent]]
+ * [[Peer Status Text explained|Peer Status Text]]
  * [[Creating a Shark Time Trace|Shark]]
 
 # 3. Report a problem / request a feature #
