@@ -6,7 +6,7 @@ New to Transmission?
   * simplehelp.net has an introduction for [Transmission on Macs](http://www.simplehelp.net/2008/07/17/how-to-use-transmission-as-your-bittorrent-client-os-x/).
   * Jun Azua has an introduction for [Transmission GUI on Linux](http://www.junauza.com/2009/01/how-to-use-bittorrent-in-linux.html).
   * Running Transmission [[without a GUI|HeadlessUsage]]
-  * Using Transmission [[from a web browser|WebInterface]]
+  * Using Transmission [[from a web browser|Web Interface]]
   * Also see our [[Frequently Asked Questions|FrequentlyAskedQuestions]].
 
 Want to learn more?
@@ -23,7 +23,7 @@ Want to learn more?
  * [[Extending Transmission using Scripts|Scripts]]
  * [[Blocklists]]
  * [[How to build Transmission|Building Transmission]]
- * [[RPC Protocol Specification|rpc]]
+ * [[RPC Protocol Specification|RPC Protocol Specification]]
  * [[Transmisson's Peer ID and User-Agent headers|Peer ID and User Agent]]
  * [[Peer Status Text explained|Peer Status Text]]
  * [[Creating a Shark Time Trace|Shark]]
