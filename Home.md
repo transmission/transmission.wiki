@@ -32,9 +32,9 @@ Want to learn more?
 
   * If you're having trouble with Transmission, check the Troubleshooting section of our [[Frequently Asked Questions|FrequentlyAskedQuestions]].
   * Check whether the problem has already been reported:
-     * [All open tickets](https://trac.transmissionbt.com/report/2)
-     * [Search](https://trac.transmissionbt.com/search)
-  * If you don't see a ticket matching your problem or feature, read [this post](https://forum.transmissionbt.com/viewtopic.php?f=1&t=3274) about what to write, then [add a new ticket](https://trac.transmissionbt.com/newticket).
+     * [All open issues](https://github.com/transmission/transmission/issues)
+     * [Search](https://github.com/transmission/transmission/issues)
+  * If you don't see a ticket matching your problem or feature, read [this post](https://forum.transmissionbt.com/viewtopic.php?f=1&t=3274) about what to write, then [add a new ticket](https://github.com/transmission/transmission/issues/new).
   * If you _do_ see an existing ticket, please add a comment there.  The more users interested in a ticket, the higher priority it's given.
 
 # 4. For Contributors #
