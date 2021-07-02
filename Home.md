@@ -12,7 +12,7 @@ New to Transmission?
 Want to learn more?
 
   * Visit our [forums](https://forum.transmissionbt.com)
-  * Visit our [IRC](https://en.wikipedia.org/wiki/IRC) channel: [#transmission on freenode](irc://irc.freenode.net/transmission)
+  * Visit our [IRC](https://en.wikipedia.org/wiki/IRC) channel: [#transmission on Libera](http://irc.libera.chat/transmission)
   * Follow us on [twitter](https://twitter.com/transmissionbt)
 
 # 2. More Documentation #
