@@ -10,12 +10,6 @@ Source code for official releases can be found on our [download page](https://tr
 
 Automated source code tarballs including the newest code [are now available, too!](https://build.transmissionbt.com/job/trunk-linux/)
 
-If you want to check out the source code yourself from GitHub, open a terminal window and type:
-
-```console
-$ git clone https://github.com/transmission/transmission.git
-```
-
 ## On Mac OS X ##
 
 Transmission has an Xcode project file (Transmission.xcodeproj) for building in Xcode. Make sure you have this software:
@@ -150,27 +144,31 @@ $ su # if necessary for the next line
 $ make install
 ```
 
-### Building from an GitHub snapshot ###
-
-#### First Time ####
+### Building Transmission from Git (first time) ###
 
 ```console
-$ git clone https://github.com/transmission/transmission.git
+$ git clone https://github.com/transmission/transmission Transmission
 $ cd Transmission
-$ ./autogen.sh && make -s
-$ su # if necessary for the next line
-$ make install
+$ git submodule update --init
+$ mkdir build
+$ cd build
+$ # Use -DCMAKE_BUILD_TYPE=RelWithDebInfo to build optimized binary.
+$ cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
+$ make
+$ sudo make install
 ```
 
-#### Updating ####
+### Building Transmission from Git (updating) ###
 
 ```console
-$ cd Transmission
+$ cd Transmission/build
 $ make clean
-$ git pull
-$ make -s
-$ su # if necessary for the next line
-$ make install
+$ git pull --rebase --prune
+$ git submodule update
+$ # Use -DCMAKE_BUILD_TYPE=RelWithDebInfo to build optimized binary.
+$ cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
+$ make
+$ sudo make install
 ```
 
 ## On Windows ##
