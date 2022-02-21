@@ -3,7 +3,7 @@ This document explains how to remotely, or locally, connect to a Transmission se
 _If you're looking to control a Transmission session non-programatically, you can either use the transmission-remote cli, or the [[Web Interface|Web Interface]]._
 
 ## Current
-The current and in progress Specification can be found here: [/extras/rpc-spec.txt](/transmission/transmission/blob/master/extras/rpc-spec.txt).
+The current and in progress Specification can be found here: [/extras/rpc-spec.txt](/transmission/transmission/blob/master/extras/rpc-spec.md).
 
 ## Previous
  * [Version 2.9x](/transmission/transmission/blob/2.9x/extras/rpc-spec.txt)
